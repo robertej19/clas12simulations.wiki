@@ -1,6 +1,6 @@
 This is a log / workspace for working through how job submission works. Currently on v0.3 (as of 4/3/19)
 
-v0.1
+## v0.1
 -	parse scard to create instance of scard class
 -	use created scard object to write runscripts
 -	submit runscripts to run job
